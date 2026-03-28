@@ -1,0 +1,17 @@
+Project Name: Contract_summarizer
+Team:
+1. Dharmendra Kumar 
+2. Mohit
+3. Sujal Sharma
+
+project start date: 26/03/2026
+
+- This project is NLP based notebookLM clone 
+
+## building process: 
+The core architecture typically combines document parsing (to handle PDFs, text, and code), vector embedding (to convert text into searchable numerical representations), and a large language model (LLM) to generate answers grounded in the retrieved context.
+
+
+resources: 
+1. Article about the noteooklm:  https://www.theaiautomators.com/notebooklm-clone-that-you-can-sell/ 
+
