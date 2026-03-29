@@ -28,3 +28,4 @@ Adding functionalities to the buttons :
 - "describe the contract" in this button open a new page where it redirect to the link: "https://chatgpt.com/"
 - " recent work" when click on this button a new page open where it shows all the recent summaries with only one line. when clicking on any of summary it show the full summary.
 - "save to device" this button should save the file to device in txt format 
+
