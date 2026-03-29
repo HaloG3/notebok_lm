@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contract Summarizer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Summary Creation Modal -->
+    <div id="summaryModal" class="modal hidden">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeSummaryModal()">✕</button>
+            <h2>Create New Summary</h2>
+            <textarea id="summaryInput" placeholder="Enter your text here..."></textarea>
+            <button class="modal-btn" onclick="searchSummary()">🔍 Search on Google</button>
+            <button class="modal-btn modal-btn-secondary" onclick="saveSummaryModal()">Save Summary</button>
+        </div>
+    </div>
+
+    <!-- Resources Panel (Right Side) -->
+    <div id="resourcesPanel" class="resources-panel hidden">
+        <div class="resources-header">
+            <h3>Add Your Resources</h3>
+            <button class="panel-close" onclick="closeResourcesPanel()">✕</button>
+        </div>
+        <div class="resources-content">
+            <div class="upload-section">
+                <label>Upload Files:</label>
+                <input type="file" id="fileUpload" accept=".pdf,.txt,.jpg,.jpeg,.png" multiple>
+                <button class="upload-btn" onclick="uploadFiles()">Upload Resources</button>
+            </div>
+            <div class="divider">OR</div>
+            <div class="link-section">
+                <label>Paste Link:</label>
+                <input type="url" id="linkInput" placeholder="https://example.com">
+                <button class="upload-btn" onclick="addLink()">Add Link</button>
+            </div>
+            <div id="resourcesList" class="resources-list">
+                <!-- Resources will be listed here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Work Modal -->
+    <div id="recentWorkModal" class="modal hidden">
+        <div class="modal-content large-modal">
+            <button class="modal-close" onclick="closeRecentWorkModal()">✕</button>
+            <h2>Recent Work</h2>
+            <div id="recentWorkList" class="recent-work-list">
+                <!-- Recent work summaries will be populated here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Overlay -->
+    <div id="modalOverlay" class="modal-overlay hidden" onclick="closeAllModals()"></div>
+
+    <header>
+        <div class="header-left">Contract Summarizer</div>
+        <div class="header-right">
+            <button class="settings-btn" onclick="toggleSettings()">⚙️ Settings</button>
+            <div class="settings-menu" id="settingsMenu">
+                <div class="theme-setting">
+                    <label>Theme:</label>
+                    <label class="toggle-switch" for="themeToggle">
+                        <input type="checkbox" id="themeToggle" onchange="toggleTheme()">
+                        <span class="toggle-slider"></span>
+                    </label>
+                    <span class="toggle-label" id="themeLabel">Light</span>
+                </div>
+                <div>
+                    <label>Output Language:</label>
+                    <select id="outputLanguage">
+                        <option value="en">English</option>
+                        <option value="es">Spanish</option>
+                        <option value="fr">French</option>
+                    </select>
+                </div>
+            </div>
+            <button class="profile-btn" onclick="openProfile()">👤</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="top-buttons">
+            <button class="primary-btn" onclick="openSummaryModal()">+</button>
+            <button class="action-btn" onclick="openResourcesPanel()">📎 Add Your Resources</button>
+        </div>
+        
+        <div class="button-grid">
+            <button class="action-btn" onclick="openChatGPT()">📄 Describe the Contract</button>
+            <button class="history-btn" onclick="openRecentWorkModal()">📚 Recent Work</button>
+            <button class="save-btn" onclick="downloadSummary()">💾 Save to device </button>
+        </div>
+        
+        <div id="historyList" style="display: none; margin-top: 20px; max-width: 1000px;">
+            <!-- History items will be populated here -->
+            <div class="summary-card">
+                <h3>Recent Work</h3>
+                <p>No recent work yet.</p>
+            </div>
+        </div>
+        
+        <!-- Recent Summaries Section -->
+        <div id="recentSummaries" style="margin-top: 40px; max-width: 800px; display: none;">
+            <h3>Recent Summaries</h3>
+            <div id="summariesList">
+                <!-- Recent summaries will be populated here -->
+            </div>
+        </div>
+        
+        <button class="more-btn" onclick="toggleFooter()">More</button>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Made with ❤️ . College major project 2026</p>
+            <div class="footer-links">
+                <a href="mailto:mohitrao333034@gmail.com">📧 Contact</a>
+                <a href="https://github.com/HaloG3/notebok_lm/" target="_blank">⛓️‍💥 GitHub</a>
+            </div>
+            <div class="quote">
+                "The best way to predict the future is to create it." - Peter Drucker
+            </div>
+        </div>
+        <button class="footer-hide-btn" onclick="hideFooter()">✕</button>
+    </footer>
+
+    <script src="backend.js"></script>
+</body>
+</html>

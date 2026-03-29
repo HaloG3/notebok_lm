@@ -1,0 +1,30 @@
+## prompt for frontend: 
+hey make a index page of clone of notebooklm by google. its name is "Contract Summarizer",
+ header should be look like this : 
+    - in top right corner icon of a man for the profile , and it is also a buttom to open the profile.
+    - near that icon slighly left side add a button of settings , in which add buttons of tools like: themes (dark , light), output language 
+    - in the left part show the name "Contract summarizer"
+main body : 
+- add a square button with round corners for create new summary, 
+- add same button for describe the Contract
+maintain the histrory of previous chats and add a history button with name "recent work"
+- add a button for the save the summary offline "save "
+
+
+footer:
+- add this footer for all pages  "Made with ❤️ . College major project 2026 "
+embedd the links of contact email in mail icon : mohitrao333034@gmail.com, 
+github : https://github.com/HaloG3/notebok_lm/
+- add some good short quote related to beginners developers.
+
+## prompt 2 : 
+make the background with gradient od some romantic colors , and in buttons add some negative color of background , and add the animations to the buttons when howering the curson on it.
+
+## prompt 3 
+Adding functionalities to the buttons :
+- "+ create new summary" a new page should open where a input box, in which we can write the text and  give a search button there so we can search the typed thing on google.com 
+- "Add your resources" button : when clicking ion this button open a new box in right side of the page 
+- where these things is given : a button to upload the resources , in pdf format, txt format , image format, or just pasting a link 
+- "describe the contract" in this button open a new page where it redirect to the link: "https://chatgpt.com/"
+- " recent work" when click on this button a new page open where it shows all the recent summaries with only one line. when clicking on any of summary it show the full summary.
+- "save to device" this button should save the file to device in txt format 

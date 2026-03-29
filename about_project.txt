@@ -15,3 +15,10 @@ The core architecture typically combines document parsing (to handle PDFs, text,
 resources: 
 1. Article about the noteooklm:  https://www.theaiautomators.com/notebooklm-clone-that-you-can-sell/ 
 
+
+# day 1 29/03/2026 
+work by Mohit 
+
+- frontend is usable now 
+- host the website to github pages. 
+- make the project usable 
